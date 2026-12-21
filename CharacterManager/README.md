@@ -1,4 +1,3 @@
-
 # Character Manager — TP3 (Java Visual SIH-6406)
 
 ## Deskripsi
@@ -19,7 +18,7 @@ sebagai bagian dari Mini-Challenge TP3.
 ## Hasil Program
 
 ### Screenshot Output Terminal
-![Output Character Manager](![alt text](output.png))
+![Output Character Manager](output.png)
 
 ## Struktur Folder
 
@@ -45,4 +44,4 @@ CharacterManager/
 
 ## Google Docs
 Link analisis desain:
-[(https://docs.google.com/document/d/1mRM4FP-G3FQSnglx8-xuExJzpEooGKjCyzlor5dXNb0/edit?usp=sharing)]
+[Analisis Desain Character Manager TP3](https://docs.google.com/document/d/1mRM4FP-G3FQSnglx8-xuExJzpEooGKjCyzlor5dXNb0/edit?usp=sharing)
